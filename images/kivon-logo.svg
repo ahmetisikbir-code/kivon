@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-labelledby="title"><title id="title">KIVON</title><g transform="translate(8 8)"><path fill="#102747" d="M0 18Q0 0 18 0h75v72L0 165z"/><path fill="#1769e8" d="M102 8h108L88 132l-64 56H0v-62z"/><path fill="#1769e8" d="M91 121l63-59 121 126H166z"/></g><text x="300" y="151" font-family="Manrope,Arial,sans-serif" font-size="145" font-weight="800" letter-spacing="-7" fill="#102747">KIVON</text><circle cx="866" cy="139" r="25" fill="#1769e8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1232 291" role="img" aria-labelledby="title">
+<title id="title">KIVON</title>
+<g>
+<path fill="#102747" d="M19 18H135V79c0 7-3 13-8 18L19 205V18Z"/>
+<path fill="#1769e8" d="M221 24h81L116 211c-7 7-16 11-26 11H19v-17L221 24Z"/>
+<path fill="#1769e8" d="M116 191 195 111l124 157h-91c-12 0-23-5-31-14l-81-63Z"/>
+</g>
+<g fill="#102747">
+<path d="M354 58h40v76l73-76h49l-82 88 84 86h-51l-73-77v77h-40V58Z"/>
+<path d="M532 58h40v174h-40z"/>
+<path d="M581 58h44l52 119 52-119h44l-79 174h-35L581 58Z"/>
+<path d="M760 145c0-53 39-91 96-91s96 38 96 91-39 91-96 91-96-38-96-91Zm151 0c0-33-22-55-55-55s-55 22-55 55 22 55 55 55 55-22 55-55Z"/>
+<path d="M970 58h39l83 111V58h40v174h-38l-84-112v112h-40V58Z"/>
+</g>
+<circle cx="1184" cy="204" r="29" fill="#1769e8"/>
+</svg>
