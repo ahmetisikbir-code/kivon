@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.env
+data/*.json
+.env*
+!.env.example
+
+public/uploads/

@@ -1,0 +1,28 @@
+KIVON 4.7.0 UPDATE PATCH
+
+Apply this patch to the existing KIVON 4.6.0 project folder. Extract and merge/overwrite only the files included here.
+Do NOT delete or replace the existing .env, data/, public/uploads/, or other project files.
+
+Included:
+- Turkish and English privacy/KVKK notice pages
+- Turkish and English cookie policy pages
+- Turkish and English FAQ pages
+- Footer links to legal pages and cookie preferences
+- Cookie preference notice (no analytics or advertising trackers are added)
+- Contact form privacy-notice checkbox in Turkish and English
+- Server-side validation and notice-version/acceptance timestamp recorded for new enquiries
+- New pages added to sitemap
+- Version updated to 4.7.0
+
+Important before public launch:
+1. The privacy text is a technical draft, not a legal opinion. Verify the official data-controller identity, data retention schedule, hosting provider/location, email provider, and KVKK Article 9 international-transfer mechanism with a qualified professional.
+2. The Neon database region currently used by the project is AWS sa-east-1 (São Paulo, Brazil). This is disclosed in the draft privacy notice and requires a compliant international-transfer basis and contractual safeguards before processing personal data in production.
+3. The public website hosting provider is not yet known. Add its correct identity/location to the privacy notice after confirming it.
+4. No analytics/marketing tracking scripts are included in this patch.
+5. Keep the current .env and DATABASE_URL secret. Never share them.
+
+After applying:
+  npm install
+  npm run build
+  npm start
+Then test /api/health, /gizlilik, /cerezler, /sss, /en/privacy, /en/cookies, /en/faq and both contact forms.

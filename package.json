@@ -1,0 +1,17 @@
+{
+  "name": "kivon-digital-experience",
+  "type": "module",
+  "version": "4.7.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "setup-admin": "node scripts/setup-admin.mjs",
+    "start": "node server/index.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {}
+}

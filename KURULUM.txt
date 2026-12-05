@@ -1,0 +1,23 @@
+KIVON v4.7.0 — GÜVENLİ GÜNCELLEME
+
+ÖNEMLİ: Bu bir yama paketidir. Mevcut proje klasörünü silmeyin ve .env dosyasını değiştirmeyin.
+
+1) Önce mevcut proje klasörünüzün bir yedeğini alın.
+2) ZIP içindeki src klasörünü mevcut KIVON proje klasörüne kopyalayın; Windows sorarsa yalnızca aynı isimli dosyaların üzerine yazın.
+3) ZIP içindeki server-index.mjs dosyasını mevcut projedeki server/index.mjs dosyasının yerine koyun (ZIP'te server-index.mjs adıyla tutulmuştur).
+4) package.json sürüm bilgisini 4.7.0 olarak güncellemek isterseniz paketteki package.json ile değiştirin. Bağımlılık sürümleri değişmedi.
+5) .env, data/, public/uploads/ klasörlerini KESİNLİKLE silmeyin veya üzerine yazmayın. Neon DATABASE_URL içeren .env dosyanız korunmalı.
+6) Proje klasöründe PowerShell açıp: npm run build
+7) Build başarılı olursa: npm start
+8) /api/health adresinde version 4.7.0 ve storage postgres göründüğünü doğrulayın.
+
+Test notu: server/index.mjs Node.js sözdizimi kontrolünden geçti. Yerel API testi sağlık kontrolünü ve KVKK bildirimi olmadan formun reddedilmesini / bildirimle kabul edilmesini doğruladı. Astro build bu çalışma ortamında npm kayıt sunucusuna erişilemediği için burada çalıştırılamadı; kendi bilgisayarınızda mutlaka npm run build çalıştırın.
+
+CANLIYA ALMADAN ÖNCE:
+- Veri sorumlusunun resmi unvanı ve tebligat adresi KVKK sayfalarına eklenmeli.
+- Veri saklama süreleri ve Neon/Resend/Google Fonts veri işleme-lokasyon koşulları doğrulanmalı.
+- Gerçek alan adında çerez ve üçüncü taraf istek taraması yapılmalı.
+- HTTPS hosting, production env değişkenleri ve admin kimlik bilgileri ayarlanmalı.
+- Resend alan adı doğrulaması ve gerçek teslimat testi yapılmalı.
+
+Yasal sayfalar tamamlanmış hukuk görüşü değildir; eksik veri sorumlusu bilgileri bilerek uydurulmamıştır.
